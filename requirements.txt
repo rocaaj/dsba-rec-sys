@@ -1,0 +1,6 @@
+# Recommendation system notebook (aroca_rec_sys.ipynb)
+scikit-surprise
+pandas
+numpy
+matplotlib
+jupyter

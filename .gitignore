@@ -1,0 +1,17 @@
+# Avoid bloating repo / LFS - data and course materials
+data/
+materials/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
